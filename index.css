@@ -1,0 +1,108 @@
+body {
+  background-color: #fdf5e6;
+  margin: 0;
+}
+
+.başlık {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+  padding-bottom: 1px;
+  font-family: "Cinzel", serif;
+  font-size: 25px;
+  font-weight: bold;
+  color: #a52a2a;
+  margin-bottom: 50px;
+}
+
+.başlık::after {
+  content: "";
+  position: absolute;
+  text-align: center;
+  border-bottom: 2px solid #d4af37;
+  border-radius: 0 0 10px 10px;
+  padding: 10px;
+  width: 1050px;
+  display: block;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.katagoriler {
+  font-family: "Cormorant Garamond", serif;
+  color: #2f1b12;
+  font-size: 22px;
+  font-weight: bolder;
+  text-orientation: space-between;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.katagori-satırı {
+  display: flex;
+  align-items: center;
+  margin-left: 425px;
+  gap: 70px;
+}
+
+.katagori-satırı > div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.altbaşlık {
+  color: #a52a2a;
+}
+
+.açıklama {
+  font-family: "Nunito", sans-serif;
+  font-size: 11px;
+  color: #555;
+}
+
+.parağ {
+  font-family: "Nunito", sans-serif;
+  font-size: 13px;
+  color: #d4af37;
+}
+
+li:hover {
+  color: #91113c;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.dikey {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-size: 30px;
+  font-weight: bold;
+  position: relative;
+}
+
+.yemek-resim {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  position: relative;
+  top: 50%;
+  left: 20%;
+}
+
+.footer-başlık {
+  font-family: "BJCree", serif;
+  color: #140404;
+  font-size: 13px;
+  font-weight: bold;
+  display: flex;
+  text-align: center;
+  margin-top: 30px;
+  width: 100%;
+  height: 50px;
+  background-color: #d4af37;
+  justify-content: center;
+}
